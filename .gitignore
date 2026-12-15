@@ -1,0 +1,4 @@
+*.pem
+*.xapk
+*.apk
+__pycache__/
